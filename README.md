@@ -1,4 +1,4 @@
-# rhythmbox
+# seamlesscv
 
 ## Adding videos
 
